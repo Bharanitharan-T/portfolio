@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — BHARANITHARAN T</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">BHARANITHARAN T</a>
+    <nav class="nav-links">
+      <a href="about.html" class="active">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <!-- Go Back button (returns to index.html) -->
+  <a href="index.html" class="backBtn">← Go Back</a>
+
+  <main class="single container center">
+    <div class="cardBox">
+      <img class="largePhoto" src="assets/PIC.jpg" alt="" />
+      <h1>BHARANITHARAN T</h1>
+      <p class="muted">Instrumentation Engineer — hardware-minded & prototyping focused</p>
+
+      <section>
+        <h2>Summary</h2>
+        <p>I am an instrumentation engineering student with hands-on projects in robotics and medical devices (Neerbot, Insuchill).I enjoy embedded systems, sensor integration, and building end-to-end prototypes that solve real problems.</p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <ul>
+          <li>B.E — Electronics &amp; Instrumentation Engineering, Kongu Engineering College (CGPA: 7.91)</li>
+          <li>Government Higher Secondary School ,Ingur — 82%</li>
+          <li>Government Higher Secondary School, M.Pidariyur — All Pass</li>
+        </ul>
+      </section>
+
+      <a class="btn" href="assets/Professional Modern CV Resume-1.pdf" download>Download Resume</a>
+    </div>
+  </main>
+
+  <script>
+    document.querySelector('.nav-toggle')?.addEventListener('click', ()=> document.querySelector('.nav-links')?.classList.toggle('open'));
+  </script>
+</body>
+</html>

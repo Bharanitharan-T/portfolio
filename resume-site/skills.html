@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skills — BHARANITHARAN T</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="index.html">BHARANITHARAN T</a>
+    <nav class="nav-links">
+      <a href="about.html">About</a>
+      <a href="skills.html" class="active">Skills</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <!-- Go Back button -->
+  <a href="index.html" class="backBtn">← Go Back</a>
+
+  <main class="container">
+    <section class="content full">
+      <h1>Skills</h1>
+
+      <h2>Technical</h2>
+      <ul>
+        <li>Embedded Systems &amp; Microcontrollers (Arduino, STM32 — prototyping)</li>
+        <li>Sensor interfacing, Data acquisition, Signal conditioning</li>
+        <li>Control systems, PLC basics</li>
+        <li>Basic electronics: Analog integrator circuits, ADC/DAC</li>
+        <li>MATLAB — real-time sensor analysis</li>
+      </ul>
+
+      <h2>Software / Tools</h2>
+      <ul>
+        <li>AutoCAD Electrical, EPLAN</li>
+        <li>MATLAB</li>
+        <li>Basic web UI knowledge (React/Vite) for dashboards & demos</li>
+      </ul>
+
+      <h2>Soft skills</h2>
+      <ul>
+        <li>Problem solving, critical thinking</li>
+        <li>Team collaboration &amp; communication</li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    document.querySelector('.nav-toggle')?.addEventListener('click', ()=> document.querySelector('.nav-links')?.classList.toggle('open'));
+  </script>
+</body>
+</html>

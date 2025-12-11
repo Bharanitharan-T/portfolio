@@ -1,0 +1,73 @@
+:root{
+  --bg:#081028;
+  --card:#0f1724;
+  --glass: rgba(255,255,255,0.04);
+  --accent:#eaf2ff;
+  --muted:rgba(255,255,255,0.7);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background: linear-gradient(135deg,#081028 0%, #10203a 100%);color:var(--accent)}
+a{color:inherit;text-decoration:none}
+.container{max-width:1100px;margin:28px auto;padding:18px;display:grid;grid-template-columns:280px 1fr;gap:26px}
+@media(max-width:900px){.container{grid-template-columns:1fr;padding:12px} .nav-links{display:flex;flex-direction:column;position:static;height:auto;background:transparent}}
+
+.nav{
+  display:flex;align-items:center;justify-content:space-between;padding:14px 22px;gap:12px;position:sticky;top:0;z-index:40;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));
+  border-bottom:1px solid rgba(255,255,255,0.02);
+}
+.brand{font-weight:700}
+.nav-links{display:flex;gap:14px;align-items:center}
+.nav-links a{padding:8px 12px;border-radius:8px}
+.nav-links a:hover{background:rgba(255,255,255,0.02)}
+.nav-links a.active{background:rgba(80,160,255,0.12);font-weight:700}
+
+.nav-toggle{display:none;background:transparent;border:0;color:var(--accent);font-size:20px;cursor:pointer}
+@media(max-width:780px){.nav-toggle{display:block} .nav-links{display:none} .nav-links.open{display:flex;flex-direction:column;position:absolute;right:16px;top:60px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:10px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}}
+
+.panel{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.04);backdrop-filter:blur(8px);
+}
+.content{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  padding:22px;border-radius:12px;border:1px solid rgba(255,255,255,0.04);backdrop-filter:blur(8px);
+}
+.content.full{grid-column:1/-1}
+.photoBox{width:200px;height:200px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.06);margin-bottom:12px}
+.photoBox img{width:100%;height:100%;object-fit:cover;display:block}
+.largePhoto{width:160px;height:160px;border-radius:12px;object-fit:cover;display:block;margin:0 auto 12px}
+
+.name{margin:6px 0 0}
+.role{color:var(--muted);margin-top:6px}
+.sideButtons{margin-top:12px}
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;border:0;background:var(--glass);cursor:pointer;color:var(--accent);font-weight:600}
+.btn:hover{transform:translateY(-2px);transition:.12s}
+
+.sideSection{margin-top:18px}
+.sideSection h3{margin:8px 0}
+.muted{color:var(--muted)}
+.content h1{margin:0 0 8px}
+.content h2{margin:16px 0 6px}
+.content ul{padding-left:18px;color:var(--muted)}
+
+/* --- Go Back button style --- */
+.backBtn {
+  display: inline-block;
+  margin: 16px 18px;
+  padding: 8px 14px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 10px;
+  font-weight: 600;
+  backdrop-filter: blur(6px);
+  color: var(--accent);
+  transition: .15s;
+  text-decoration: none;
+}
+
+.backBtn:hover {
+  background: rgba(255,255,255,0.12);
+  transform: translateX(-3px);
+}
